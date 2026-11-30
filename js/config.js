@@ -30,7 +30,7 @@ const CONFIG = {
 
   // URL del despliegue (Web App) del Apps Script de Yenny (la misma de su
   // agentes/yunda_01.json en el repo del panel). Recibe los leads. PENDIENTE.
-  LEADS_WEBAPP_URL: "PENDIENTE_URL_WEBAPP",
+  LEADS_WEBAPP_URL: "https://script.google.com/macros/s/AKfycbygQEZb6pS9HwruotjVLziyJY4cBMpQh9kFpAFkkreRUf4Ci2oz0dfSFaV3ucRxinBVPQ/exec",
 
   // Dirección pública del sitio, con "/" al final. Se usa en los mensajes que
   // se comparten (por ejemplo "Copiar para WhatsApp" en Solicitudes).
