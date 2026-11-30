@@ -11,13 +11,13 @@
   --muted: #5d5748;
   --line: #e3dccb;
   --line-soft: #ece6d6;
-  --forest: #3f5a44;
-  --forest-dark: #2c4030;
-  --tint: #e7efe3;
-  --brass: #a9812e;
-  --brass-light: #d9b25f;
+  --forest: #0b4d33;
+  --forest-dark: #012b1b;
+  --tint: #e8f0ea;
+  --brass: #d4a94a;
+  --brass-light: #f2cf73;
   --brass-text: #7c5c14;
-  --night: #0a0f0c;
+  --night: #012b1b;
   --wa: #1f9d55;
   --wa-dark: #187d44;
   --radio: 14px;
@@ -81,7 +81,7 @@ a { color: inherit; }
 .card-image-link { aspect-ratio: 4 / 3; }
 .card-badge { top: 14px; left: 14px; padding: 6px 12px; font-size: 12px; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.18); }
 .card-badge.venta { background: var(--forest); }
-.card-badge.arriendo { background: #8a5a2e; }
+.card-badge.arriendo { background: #7c5c14; }
 .card-body { padding: 18px 20px 20px; gap: 8px; }
 .card-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
 .card-price { font-size: 28px; line-height: 1.1; color: var(--forest-dark); }
@@ -106,21 +106,21 @@ a { color: inherit; }
 .sitefoot-links { display: flex; flex-wrap: wrap; gap: 6px 22px; }
 .sitefoot-links a { color: #e9e3d0; text-decoration: none; font-size: 14px; }
 .sitefoot-links a:hover { color: var(--brass-light); }
-.sitefoot-nota { max-width: 1220px; margin: 26px auto 0; padding-top: 20px; border-top: 1px solid #243027; font-size: 12px; color: #8e8873; }
+.sitefoot-nota { max-width: 1220px; margin: 26px auto 0; padding-top: 20px; border-top: 1px solid #1c4a34; font-size: 12px; color: #8e8873; }
 @media (min-width: 900px) { .sitefoot { padding: 48px 32px 30px; } }
 
 /* ── Ficha del inmueble ─────────────────────────────────────── */
-.detail-overlay { background: rgba(10, 15, 12, 0.62); }
+.detail-overlay { background: rgba(1, 43, 27, 0.62); }
 .detail-panel { background: var(--paper); max-width: 1120px; }
 @media (min-width: 700px) { .detail-panel { border-radius: 22px; } }
-.detail-close { background: rgba(10, 15, 12, 0.6); top: 16px; right: 16px; }
+.detail-close { background: rgba(1, 43, 27, 0.6); top: 16px; right: 16px; }
 
 .fi { padding: 18px 16px 0; }
 .fi-volver { background: none; border: none; padding: 6px 0; margin: 0 0 12px; font-family: inherit; font-size: 14px; font-weight: 600; color: var(--forest-dark); cursor: pointer; }
 .fi-volver:hover { color: var(--brass-text); }
 .fi-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 22px; }
 
-.fi .detail-carousel { border-radius: 16px; aspect-ratio: 4 / 3; background: #1c231d; }
+.fi .detail-carousel { border-radius: 16px; aspect-ratio: 4 / 3; background: #012b1b; }
 .fi .carousel-zoom { left: 14px; bottom: 14px; }
 .fi-miniaturas { display: flex; gap: 8px; margin-top: 10px; overflow-x: auto; scrollbar-width: none; }
 .fi-miniaturas::-webkit-scrollbar { display: none; }
@@ -132,7 +132,7 @@ a { color: inherit; }
 .fi-etiquetas { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
 .fi-etq { font-size: 12px; font-weight: 600; padding: 5px 12px; border-radius: 999px; background: var(--tint); color: var(--forest-dark); }
 .fi-etq.venta { background: var(--forest); color: #fff; }
-.fi-etq.arriendo { background: #8a5a2e; color: #fff; }
+.fi-etq.arriendo { background: #7c5c14; color: #fff; }
 .fi-etq.credito { background: #f3e7c6; color: var(--brass-text); }
 .fi .detail-title { margin: 0; font-family: var(--font-display); font-weight: 500; font-size: clamp(26px, 3.4vw, 36px); line-height: 1.12; color: var(--forest-dark); }
 .fi-ubicacion { display: flex; align-items: center; gap: 6px; margin: 8px 0 0; color: var(--muted); font-size: 15px; }
@@ -215,3 +215,16 @@ a { color: inherit; }
 .lead-card, .credito-form, .credito-resultado, .solicitud-card { border-radius: 18px; }
 .info-banner, .credito-cuota-box { border-radius: 12px; }
 .lead-input, .detail-lead-input { border-radius: 10px; }
+
+/* ── Marca Yenny Yunda: verde y dorado, encabezado oscuro en todas las páginas ── */
+:root { --night: #012b1b; --brass: #d4a94a; --brass-light: #f2cf73; }
+.sitebar { background: #012b1b; border-bottom: 1px solid #1c4a34; }
+.sitebar .brand-logo { height: 56px; max-width: 180px; }
+.sitebar .brand-text, .sitefoot .brand-text { display: none; }
+.sitefoot .brand-logo { height: 70px; max-width: 220px; }
+.sitebar-links a { color: #f4efe2; }
+.sitebar-links a:hover, .sitebar-links a.active { color: var(--brass-light); background: rgba(242, 207, 115, 0.1); }
+.sitebar-cta { background: var(--brass-light); color: #0d2418; }
+.sitebar-cta:hover { background: #f6dc8c; color: #0d2418; }
+.sitebar-toggle { background: #06361f; border-color: #1c4a34; color: #f4efe2; }
+.sitebar.abierto .sitebar-links { background: #06361f; border-color: #1c4a34; }

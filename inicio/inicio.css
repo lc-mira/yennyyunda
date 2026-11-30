@@ -30,8 +30,8 @@
 /* Foto del asesor */
 .hero-foto { margin: 0; position: relative; max-width: 380px; }
 .hero-foto[hidden] { display: none; }
-.hero-foto img { width: 100%; aspect-ratio: 4 / 4.4; object-fit: cover; object-position: center 22%; border-radius: 26px; display: block; border: 1px solid #2c3a2f; }
-.hero-foto figcaption { position: absolute; left: 14px; right: 14px; bottom: 14px; padding: 12px 16px; background: rgba(10, 15, 12, 0.78); backdrop-filter: blur(6px); border-radius: 14px; display: flex; flex-direction: column; font-size: 13px; color: #cfc8b4; }
+.hero-foto img { width: 100%; aspect-ratio: 4 / 4.4; object-fit: cover; object-position: center 22%; border-radius: 26px; display: block; border: 1px solid #1c4a34; }
+.hero-foto figcaption { position: absolute; left: 14px; right: 14px; bottom: 14px; padding: 12px 16px; background: rgba(1, 43, 27, 0.78); backdrop-filter: blur(6px); border-radius: 14px; display: flex; flex-direction: column; font-size: 13px; color: #cfc8b4; }
 .hero-foto figcaption strong { font-family: var(--font-display); font-weight: 500; font-size: 18px; color: #f7f1df; }
 
 /* Cifras */
@@ -58,7 +58,7 @@
 .d-foto img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .d-badge { position: absolute; top: 14px; left: 14px; padding: 6px 12px; border-radius: 999px; font-size: 12px; font-weight: 600; color: #fff; }
 .d-badge.venta { background: var(--forest); }
-.d-badge.arriendo { background: #8a5a2e; }
+.d-badge.arriendo { background: #7c5c14; }
 .d-cuerpo { padding: 18px 20px 20px; display: flex; flex-direction: column; gap: 8px; }
 .d-fila { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
 .d-precio { font-family: var(--font-display); font-weight: 500; font-size: 26px; color: var(--forest-dark); }
@@ -88,13 +88,13 @@
 .bloque-oscuro { max-width: none; margin-top: 56px; padding: 56px max(20px, calc((100% - 1220px) / 2 + 20px)) 60px; background: var(--night); color: #f4efe2; }
 .bloque-oscuro .bloque-cab h2 { color: #f7f1df; }
 .pasos { list-style: none; margin: 0; padding: 0; display: grid; gap: 22px; grid-template-columns: minmax(0, 1fr); }
-.pasos li { padding-top: 18px; border-top: 1px solid #2a372d; }
+.pasos li { padding-top: 18px; border-top: 1px solid #1c4a34; }
 .paso-n { display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; border-radius: 50%; border: 1px solid var(--brass-light); color: var(--brass-light); font-family: var(--font-display); font-size: 17px; margin-bottom: 12px; }
 .pasos h3 { margin: 0 0 6px; font-size: 20px; color: #f7f1df; }
 .pasos p { margin: 0; font-size: 14px; line-height: 1.6; color: #b9b29d; }
 
 /* Banda de la red de colegas */
-.banda { padding: 36px 24px; background: var(--tint); border: 1px solid #d3dfcd; border-radius: 24px; text-align: center; }
+.banda { padding: 36px 24px; background: var(--tint); border: 1px solid #cfded3; border-radius: 24px; text-align: center; }
 .banda h2 { margin: 0 auto 10px; max-width: 28ch; font-size: clamp(24px, 3.4vw, 34px); color: var(--forest-dark); }
 .banda p { margin: 0 auto 22px; max-width: 54ch; color: var(--muted); font-size: 16px; }
 .banda-botones { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
@@ -105,15 +105,6 @@
 .btn-claro:hover { border-color: var(--forest); }
 
 .pagina-inicio .sitefoot { margin-top: 56px; }
-.pagina-inicio .sitebar { background: var(--night); border-bottom-color: #1b251e; }
-.pagina-inicio .sitebar .brand-text strong { color: #f4efe2; }
-.pagina-inicio .sitebar .brand-text span { color: #b9b29d; }
-.pagina-inicio .sitebar-links a { color: #cfc8b4; }
-.pagina-inicio .sitebar-links a:hover, .pagina-inicio .sitebar-links a.active { background: #1b251e; color: #f7f1df; }
-.pagina-inicio .sitebar-toggle { background: #131b15; border-color: #2a372d; color: #f4efe2; }
-.pagina-inicio .sitebar.abierto .sitebar-links { background: #131b15; border-color: #2a372d; }
-.pagina-inicio .sitebar-cta { background: var(--brass-light); color: #1c1a10; }
-.pagina-inicio .sitebar-cta:hover { background: #e6c279; }
 
 @media (min-width: 640px) {
   .cifras-inner { grid-template-columns: repeat(3, 1fr); }
@@ -134,3 +125,34 @@
   .pasos { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
 @media (max-width: 899px) { .hero-foto { max-width: 300px; } }
+
+/* ---- Portada de marca: Yenny Yunda ---- */
+.hero.con-banner::after { display: none; }
+.hero.con-banner { background: var(--night); padding-bottom: 64px; }
+.hero.con-banner .hero-foto { display: none; }
+.hero-banner { position: relative; margin: -44px -20px 18px; aspect-ratio: 700 / 776; max-height: 520px; background: url("../img/hero-yenny.webp") center bottom / contain no-repeat; }
+.hero-banner::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to bottom, rgba(1, 43, 27, 0) 74%, var(--night) 100%); }
+.con-banner .hero-eyebrow { letter-spacing: 0.34em; color: #f4efe2; font-weight: 500; font-size: 14px; margin-bottom: 4px; }
+.con-banner h1 { font-family: "Playfair Display", var(--font-display); font-size: clamp(44px, 7vw, 84px); line-height: 1.08; max-width: none; color: var(--brass-light); }
+.hero-cargo { display: inline-block; margin: 12px 0 0; padding: 9px 18px; border: 1px solid var(--brass); color: var(--brass-light); font-size: clamp(12px, 1.5vw, 17px); letter-spacing: 0.2em; text-transform: uppercase; }
+.con-banner .hero-sub { color: #f4efe2; }
+.hero-lema { margin: 14px 0 0; font-family: "Playfair Display", var(--font-display); font-style: italic; font-size: 18px; color: #f4efe2; }
+.hero-lema em { color: var(--brass-light); }
+.hero-botones { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px; }
+.hb { flex: 1 1 230px; max-width: 300px; text-align: center; padding: 15px 22px; border-radius: 999px; border: 1px solid var(--brass-light); font-weight: 600; text-decoration: none; }
+.hb-lleno { background: linear-gradient(135deg, #f6dc8c, #cfa33f); color: #0d2418; }
+.hb-borde { color: #f7f1df; }
+.hb-borde:hover { background: rgba(242, 207, 115, 0.12); }
+/* Curva dorada de la maqueta */
+.hero-curva { position: absolute; left: 0; right: 0; bottom: -1px; width: 100%; height: 46px; pointer-events: none; z-index: 2; }
+@media (min-width: 900px) {
+  .hero.con-banner { padding: 0 32px; min-height: 720px; display: flex; align-items: center; }
+  .hero.con-banner .hero-inner { width: 100%; max-width: 1220px; display: block; padding: 48px 0 92px; }
+  .hero.con-banner .hero-texto { max-width: 560px; margin-left: auto; }
+  .hero-banner { position: absolute; left: max(0px, calc(50% - 700px)); bottom: 0; top: auto; width: 46%; max-width: 640px; max-height: none; margin: 0; }
+  .hero-banner::after { display: none; }
+  .con-banner .buscador { max-width: 560px; }
+  .hero-curva { height: 84px; }
+}
+.buscador-ir, .btn-primario, .sitebar-cta, .lead-submit, .nodisp-btn.primario { background: var(--brass-light); border-color: var(--brass-light); color: #0d2418; }
+.buscador-modo input:checked + span { background: var(--brass-light); color: #0d2418; }

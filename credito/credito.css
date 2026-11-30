@@ -152,8 +152,8 @@
 /* Caja informativa (reemplaza el texto suelto de "hint") */
 .info-banner {
   margin-top: 14px;
-  background: #eef1e6;
-  border: 1px solid #d7e0cd;
+  background: #e8f0ea;
+  border: 1px solid #cfded3;
   border-radius: 8px;
   padding: 12px 14px;
   font-size: 12px;
@@ -194,7 +194,7 @@
 .credito-cuota-box {
   text-align: center;
   padding: 18px;
-  background: #eef1e6;
+  background: #e8f0ea;
   border-radius: 8px;
 }
 .credito-cuota-label { display: block; font-size: 13px; color: var(--muted); margin-bottom: 4px; }
@@ -215,7 +215,7 @@
   padding: 10px 14px;
   border-radius: 6px;
 }
-.credito-cumplimiento.ok { background: #eef1e6; color: var(--forest-dark); }
+.credito-cumplimiento.ok { background: #e8f0ea; color: var(--forest-dark); }
 .credito-cumplimiento.no-ok { background: #f6e6df; color: #8a4127; }
 
 .credito-docs h3 { font-size: 14px; margin: 0 0 8px; color: var(--ink); }

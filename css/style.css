@@ -4,11 +4,11 @@
   --ink: #232b22;
   --muted: #6d6759;
   --line: #e3dccb;
-  --forest: #3f5a44;
-  --forest-dark: #2c4030;
-  --brass: #a9812e;
-  --tag-venta: #3f5a44;
-  --tag-arriendo: #8a5a2e;
+  --forest: #0b4d33;
+  --forest-dark: #012b1b;
+  --brass: #d4a94a;
+  --tag-venta: #0b4d33;
+  --tag-arriendo: #7c5c14;
 
   --font-display: "Fraunces", serif;
   --font-body: "Work Sans", sans-serif;
@@ -488,7 +488,7 @@ body {
   font-size: 13px;
   font-weight: 600;
   color: var(--forest-dark);
-  background: #eef1e6;
+  background: #e8f0ea;
   border-bottom: 1px solid var(--line);
 }
 @media (min-width: 860px) { .sales-banner { padding: 10px max(32px, calc((100% - 1220px) / 2 + 20px)); } }
@@ -500,7 +500,7 @@ body.no-scroll { overflow: hidden; }
   position: fixed;
   inset: 0;
   z-index: 40;
-  background: rgba(20, 24, 18, 0.55);
+  background: rgba(1, 30, 19, 0.55);
   display: flex;
   align-items: flex-start;
   justify-content: center;
@@ -533,7 +533,7 @@ body.no-scroll { overflow: hidden; }
   height: 34px;
   border-radius: 50%;
   border: none;
-  background: rgba(20,24,18,0.55);
+  background: rgba(1,30,19,0.55);
   color: #fff;
   font-size: 15px;
   cursor: pointer;
@@ -541,13 +541,13 @@ body.no-scroll { overflow: hidden; }
   align-items: center;
   justify-content: center;
 }
-.detail-close:hover { background: rgba(20,24,18,0.75); }
+.detail-close:hover { background: rgba(1,30,19,0.75); }
 .detail-close:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
 
 .detail-carousel {
   position: relative;
   aspect-ratio: 4 / 3;
-  background: #1f2721; /* color de las franjas cuando la foto es vertical */
+  background: #012b1b; /* color de las franjas cuando la foto es vertical */
   overflow: hidden;
 }
 .detail-carousel-track {
@@ -809,20 +809,20 @@ body.no-scroll { overflow: hidden; }
   border: none;
   border-radius: 999px;
   padding: 6px 11px;
-  background: rgba(20, 24, 18, 0.6);
+  background: rgba(1, 30, 19, 0.6);
   color: #fff;
   font-size: 12px;
   font-weight: 600;
   cursor: pointer;
 }
-.carousel-zoom:hover { background: rgba(20, 24, 18, 0.8); }
+.carousel-zoom:hover { background: rgba(1, 30, 19, 0.8); }
 .carousel-zoom svg { width: 14px; height: 14px; }
 
 .lightbox {
   position: fixed;
   inset: 0;
   z-index: 60;
-  background: #0e120f;
+  background: #001a10;
   display: flex;
   flex-direction: column;
   user-select: none;

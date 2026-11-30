@@ -1,5 +1,5 @@
 // ─────────────────────────────────────────────────────────────
-// CONFIGURACIÓN — Yenny Yunda Broker Inmobiliario (plan Crecimiento)
+// CONFIGURACIÓN — Yenny Yunda Consultora Inmobiliaria (plan Crecimiento)
 // Este es el único archivo que se edita para ajustar el sitio.
 // Los valores "PENDIENTE_..." se llenan al terminar la instalación
 // (ver README.md).
@@ -37,13 +37,13 @@ const CONFIG = {
   BASE_URL: "https://lc-mira.github.io/yennyyunda/",
 
   // Marca
-  MARCA_NOMBRE: "Yenny Yunda Broker Inmobiliario",
-  MARCA_FRASE: "Tu hogar en el Sur de Cali, a un clic",
-  LOGO_URL: "",          // ej. "img/logo.png" (ruta relativa a la raíz del sitio)
-  FOTO_AGENTE_URL: "",   // ej. "img/agente.jpg"
+  MARCA_NOMBRE: "Yenny Yunda Consultora Inmobiliaria",
+  MARCA_FRASE: "Tu patrimonio merece decisiones inteligentes.",
+  LOGO_URL: "img/logo.png",          // ej. "img/logo.png" (ruta relativa a la raíz del sitio)
+  FOTO_AGENTE_URL: "img/agente.jpg",   // ej. "img/agente.jpg"
 
   // Datos del asesor para portada y ficha (déjalos vacíos para ocultarlos).
-  AGENTE_CARGO: "",
+  AGENTE_CARGO: "Consultora inmobiliaria",
   AGENTE_ANIOS: 0,
   AGENTE_COLEGAS: 0,
   AGENTE_TRANSACCIONES: 0,
@@ -52,6 +52,6 @@ const CONFIG = {
   ZONAS_DESTACADAS: ["Jamundí"],
 
   // Colores: verde de la plantilla Mira (plan Crecimiento).
-  COLOR_PRIMARIO: "#0f5b4f",
-  COLOR_PRIMARIO_OSCURO: "#0b4339",
+  COLOR_PRIMARIO: "#0b4d33",
+  COLOR_PRIMARIO_OSCURO: "#012b1b",
 };

@@ -64,3 +64,6 @@
   margin: 0 0 10px;
 }
 .lead-thanks p { color: var(--muted); }
+
+/* Presupuesto: los dos campos se ajustan al ancho del celular */
+input.lead-input { min-width: 0; }

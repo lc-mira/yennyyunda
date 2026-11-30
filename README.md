@@ -1,4 +1,4 @@
-# Yenny Yunda Broker Inmobiliario — catálogo web (plan Crecimiento)
+# Yenny Yunda Consultora Inmobiliaria — catálogo web (plan Crecimiento)
 
 Sitio estático (HTML/CSS/JS) para GitHub Pages, construido sobre la plantilla Mira
 (`lc-mira/demo`). Muestra el inventario, la calculadora de crédito, el tablero de

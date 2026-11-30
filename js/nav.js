@@ -54,7 +54,7 @@ function marcaHtml(claro) {
   if (typeof CONFIG === "undefined" || !CONFIG.MARCA_NOMBRE) return "";
   const iniciales = CONFIG.MARCA_NOMBRE.split(/\s+/).filter(Boolean).slice(0, 2).map((p) => p[0]).join("").toUpperCase();
   const logo = CONFIG.LOGO_URL
-    ? `<img class="brand-logo" src="${esc(rutaSitio(CONFIG.LOGO_URL))}" alt="">`
+    ? `<img class="brand-logo" src="${esc(rutaSitio(CONFIG.LOGO_URL))}" alt="${esc(CONFIG.MARCA_NOMBRE)}">`
     : `<span class="brand-mono" aria-hidden="true">${esc(iniciales)}</span>`;
   return `<a class="brand${claro ? " brand-claro" : ""}" href="${SITE_LINKS[0].href}">${logo}<span class="brand-text"><strong>${esc(CONFIG.MARCA_NOMBRE)}</strong>${CONFIG.MARCA_FRASE ? `<span>${esc(CONFIG.MARCA_FRASE)}</span>` : ""}</span></a>`;
 }
@@ -77,7 +77,7 @@ function renderSiteNav() {
         <nav class="sitebar-links" id="sitebar-links" aria-label="Principal">
           ${SITE_LINKS.map((l) => `<a href="${l.href}" class="${currentPath === l.href ? "active" : ""}">${l.label}</a>`).join("")}
         </nav>
-        ${wa ? `<a class="sitebar-cta" id="sitebar-cta" href="${esc(wa)}" target="_blank" rel="noopener">${ICONO_WA}<span>Escríbeme</span></a>` : ""}
+        ${wa ? `<a class="sitebar-cta" id="sitebar-cta" href="${esc(wa)}" target="_blank" rel="noopener">${ICONO_WA}<span>Hablemos</span></a>` : ""}
         <button type="button" class="sitebar-toggle" id="site-nav-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="sitebar-links">
           <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="7" x2="21" y2="7"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="17" x2="21" y2="17"/></svg>
         </button>
