@@ -8,7 +8,7 @@ const CONFIG = {
   // ID de la hoja ESPEJO PÚBLICA de Yenny (la que crea su backend), NO el de la
   // Maestra. Sale al ejecutar LC_diagnostico en su Apps Script. PENDIENTE hasta
   // que el backend cree el espejo. OJO: no usar el espejo de otro cliente.
-  SPREADSHEET_ID: "PENDIENTE_ID_ESPEJO",
+  SPREADSHEET_ID: "1oGnw53BAQ0WO3EOsPG4rtkQBVrwqv532TJWijq8Endg",
 
   // API key de Google Cloud (Sheets API habilitada). Debe estar restringida a
   // los dominios donde se publique este sitio (ej. https://lc-mira.github.io/*).
