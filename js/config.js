@@ -12,7 +12,7 @@ const CONFIG = {
 
   // API key de Google Cloud (Sheets API habilitada). Debe estar restringida a
   // los dominios donde se publique este sitio (ej. https://lc-mira.github.io/*).
-  API_KEY: "AIzaSyD9dcqg2slJPnkawSjLnLpEVdhVvmmUGrA",
+  API_KEY: "AIzaSyBshbmI_xSZ28jBG0tkphHlaMLwSociG9g",
 
   // Pestaña del espejo que se lee. El backend la deja siempre como la primera.
   RANGE: "Portafolio",
