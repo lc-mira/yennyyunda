@@ -227,3 +227,5 @@ a { color: inherit; }
 .sitebar-cta:hover { background: #f6dc8c; color: #0d2418; }
 .sitebar-toggle { background: #06361f; border-color: #1c4a34; color: #f4efe2; }
 .sitebar.abierto .sitebar-links { background: #06361f; border-color: #1c4a34; }
+.sitefoot-nota { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 20px; }
+.sitefoot-mira { color: #b9b29b; letter-spacing: .02em; }
